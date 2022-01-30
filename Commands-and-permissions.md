@@ -27,3 +27,23 @@
 `/l` - Alias for /spawn
 `/hub` - Alias for /spawn
 `/setspawn` - Sets the spawn
+
+# Permissions
+## Command permissions
+`/deepslate` - `deepslate.command`
+
+`/clearchat` - `deepslate.clearchat`
+
+`/setbauwelt` - `deepslate.setbauwelt`
+
+`/bauwelt` - `deepslate.bauwelt`
+
+`/wartung` - `deepslate.wartung`
+
+`/spawn` - `deepslate.spawn`
+
+`/setspawn` - `deepslate.setspawn`
+## Other permissions
+`deepslate.wartungbypass` Allows to join the server while being in maintenance mode
+
+`deepslate.colorsigns` Allows the use of colored signs when their permission usage is turned on
