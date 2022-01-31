@@ -48,3 +48,16 @@ Toggles the colored signs feature
 `usePermission: true`
 
 If set to true, only players with the colored signs permission will be able to use the function
+
+## autoSmelt
+### price
+`price: 30`
+
+The price in XP levels the autosmelt enchantment costs a player
+
+### enabledWorlds
+`enabledWorlds:`
+
+  `- FantasyWorld`
+
+A list of worlds, where the autosmelt feature works
