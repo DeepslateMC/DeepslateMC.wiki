@@ -36,6 +36,9 @@
 
 `/setspawn` - Sets the spawn
 
+## Autosmelt
+`/autosmelt` - Enchants a pickaxe with autosmelt if the requirements (Look into the configuration section) are met
+
 # Permissions
 ## Command permissions
 `/deepslate` - `deepslate.command`
@@ -51,6 +54,8 @@
 `/spawn` - `deepslate.spawn`
 
 `/setspawn` - `deepslate.setspawn`
+
+`/autosmelt` - `deepslate.autosmelt`
 ## Other permissions
 `deepslate.wartungbypass` Allows to join the server while being in maintenance mode
 
