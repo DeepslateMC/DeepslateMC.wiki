@@ -1,6 +1,22 @@
-Welcome to the DeepslateMC wiki!
+**Welcome to the DeepslateMC wiki!**
 
+## Features
+This is a list of the current features:
+
+- Discord link commands
+- Ability to clear the chat
+- Setting a buildworld for builders
+- Maintenance mode
+- Option to disable the op command
+- Configurable /help output
+- Spawn commands
+- Ability to disable knowledgebook clicks
+- Colored signs
+- Autosmelt pickaxes
+
+## Subpages
 Here you can read everything about the following things by clicking on them:
 
 - [Commands and permissions](https://github.com/Pascalpex/DeepslateMC/wiki/Commands-and-Permissions)
 - [Config options](https://github.com/Pascalpex/DeepslateMC/wiki/Config-options)
+- [Messages file](https://github.com/Pascalpex/DeepslateMC/wiki/Messages-file)
