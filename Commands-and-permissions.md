@@ -1,6 +1,6 @@
 # Commands
 ## Deepslate
-`/deepslate reload` - Reloads the deepslate.yml file
+`/deepslate reload` - Reloads the deepslate.yml and messages.yml files
 
 `/deepslate version` - Shows information about DeepslateMC
 
@@ -14,16 +14,24 @@
 
 `/cc` - Does the same thing
 
-## Bauwelt
-`/bauwelt` - Teleports the player to the spawn of the set world
+## Buildworld
+`/buildworld` - Teleports the player to the spawn of the set world
 
-`/setbauwelt` - Sets a world
+`/bauwelt` - Alias for /buildworld
 
-## Wartung
-`/wartung` - Toggles the maintenance mode
+`/setbuildworld` - Sets a world
+
+`/setbauwelt` - Alias for /setbuildworld
+
+## Maintenance
+`/maintenance` - Toggles the maintenance mode
+
+`/wartung` - Does the same thing
 
 ## Help
 `/help` - Shows the configured help message
+
+`/hilfe` - Does the same thing
 
 ## Spawn
 `/spawn` - Teleports the player to the spawn
@@ -45,11 +53,11 @@
 
 `/clearchat` - `deepslate.clearchat`
 
-`/setbauwelt` - `deepslate.setbauwelt`
+`/setbuildworld` - `deepslate.setbuildworld`
 
-`/bauwelt` - `deepslate.bauwelt`
+`/buildworld` - `deepslate.buildworld`
 
-`/wartung` - `deepslate.wartung`
+`/maintenance` - `deepslate.maintenance`
 
 `/spawn` - `deepslate.spawn`
 
@@ -57,6 +65,6 @@
 
 `/autosmelt` - `deepslate.autosmelt`
 ## Other permissions
-`deepslate.wartungbypass` Allows to join the server while being in maintenance mode
+`deepslate.maintenancebypass` Allows to join the server while being in maintenance mode
 
 `deepslate.colorsigns` Allows the use of colored signs when their permission usage is turned on
