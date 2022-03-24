@@ -19,7 +19,7 @@ Sets wether the /op command should get initialized or not, which can be usefull 
 
 Sets if players should get teleported to spawn when joining the server
 
-Remember so set a spawn first before setting this to true
+Remember so set a spawn when setting this to true
 
 ## preventKnowledgebookClick
 `preventKnowledgebookClick: false`
