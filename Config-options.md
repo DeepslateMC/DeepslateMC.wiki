@@ -54,3 +54,13 @@ A list of worlds, where the autosmelt feature works
 `metrics: true`
 
 Decides if your server want to be part of [this page](https://pascalpex.ddns.net/metrics/deepslate/)
+
+## messages
+`messages:`
+
+  `movedWrongly: true`
+
+  `movedQuickly: true`
+
+Decides whether some messages should be enabled or not
+
