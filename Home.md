@@ -13,6 +13,7 @@ This is a list of the current features:
 - Ability to disable knowledgebook clicks
 - Colored signs
 - Autosmelt pickaxes
+- Toggleable move error messages
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
