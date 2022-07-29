@@ -64,3 +64,7 @@ Decides if your server want to be part of [this page](https://pascalpex.ddns.net
 
 Decides whether some messages should be enabled or not
 
+## debug menu name
+`f3name: '&eDeepslateMC'`
+
+Sets the brand name displayed in the F3 menu
