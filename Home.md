@@ -14,6 +14,7 @@ This is a list of the current features:
 - Colored signs
 - Autosmelt pickaxes
 - Toggleable move error messages
+- Configurable debug menu brand
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
