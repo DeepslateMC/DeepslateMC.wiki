@@ -5,7 +5,7 @@ In it you can enable or disable some features and control their behaviour.
 
 # Configuration Options
 ## discordLink
-`discordLink: https://google.de/`
+`discordLink: https://discord.gg/BGrhNnVczp`
 
 Sets the link used by the /dc and /discord command
 
