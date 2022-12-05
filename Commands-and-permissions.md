@@ -17,30 +17,18 @@
 ## Buildworld
 `/buildworld` - Teleports the player to the spawn of the set world
 
-`/bauwelt` - Alias for /buildworld
-
 `/setbuildworld` - Sets a world
-
-`/setbauwelt` - Alias for /setbuildworld
 
 ## Maintenance
 `/maintenance` - Toggles the maintenance mode
 
-`/wartung` - Does the same thing
-
 ## Help
 `/help` - Shows the configured help message
-
-`/hilfe` - Does the same thing
 
 ## Spawn
 `/spawn` - Teleports the player to the spawn
 
 `/lobby` - Alias for /spawn
-
-`/l` - Alias for /spawn
-
-`/hub` - Alias for /spawn
 
 `/setspawn` - Sets the spawn
 
