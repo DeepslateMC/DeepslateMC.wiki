@@ -22,3 +22,4 @@ Here you can read everything about the following things by clicking on them:
 - [Commands and permissions](https://github.com/Pascalpex/DeepslateMC/wiki/Commands-and-Permissions)
 - [Config options](https://github.com/Pascalpex/DeepslateMC/wiki/Config-options)
 - [Messages file](https://github.com/Pascalpex/DeepslateMC/wiki/Messages-file)
+- [Managing Commands](https://github.com/Pascalpex/DeepslateMC/wiki/Managing-Commands)
