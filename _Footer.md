@@ -1,1 +1,1 @@
-[Download here](https://pascalpex.ddns.net/files/deepslate/)
+[Download here](https://pascalpex.ddns.net/deepslate/)
