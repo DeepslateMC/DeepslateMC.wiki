@@ -15,6 +15,7 @@ This is a list of the current features:
 - Autosmelt pickaxes
 - Toggleable move error messages
 - Configurable debug menu brand
+- Simple Tablist decoration
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
