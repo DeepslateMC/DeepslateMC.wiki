@@ -68,3 +68,27 @@ Decides whether some messages should be enabled or not
 `f3name: '&eDeepslateMC'`
 
 Sets the brand name displayed in the F3 menu
+
+## tablist
+### enabled
+`enabled: false`
+
+Turns the tablist decoration on or off
+
+### header
+`header:`
+
+  `- '&4This is the'`
+
+  `- '&4default header'`
+
+The text displayed above the player list
+
+### footer
+`footer:`
+
+  `- '&6This is the'`
+
+  `- '&6default footer'`
+
+The text displayed below the player list
