@@ -92,3 +92,18 @@ The text displayed above the player list
   `- '&6default footer'`
 
 The text displayed below the player list
+
+## playerlistHover
+### enabled
+`enabled: false`
+
+Turns the custom playerlist hover text on or off
+
+### lines
+`lines:`
+
+  `- '&4This is the'`
+
+  `- '&4default text'`
+
+The lines displayed when hovering over the player count
