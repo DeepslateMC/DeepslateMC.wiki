@@ -107,3 +107,29 @@ Turns the custom playerlist hover text on or off
   `- '&4default text'`
 
 The lines displayed when hovering over the player count
+
+## bossbar
+### enabled
+`enabled: false`
+
+Turns the bossbar on or off
+
+### color
+`color: WHITE`
+
+Controls the color of the bossbar. Valid options are: `PINK`, `BLUE`, `RED`, `GREEN`, `YELLOW`, `PURPLE`,  `WHITE`
+
+### progress
+`progress: 1.0`
+
+Controls the how far the bossbar is filled. This is a value between 0 and 1
+
+### style
+`style: PROGRESS`
+
+Controls the segmentation style of the bossbar. Valid options are: `PROGRESS`, `NOTCHED_6`, `NOTCHED_10`, `NOTCHED_12`, `NOTCHED_20`. The first option is a smooth bossbar without any segments while the others options have as many segments as the name implies
+
+### text
+`text: '&6Custom Bossbar'`
+
+Sets the text displayed above the bossbar
