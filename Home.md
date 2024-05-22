@@ -16,6 +16,7 @@ This is a list of the current features:
 - Configurable debug menu brand
 - Simple Tablist decoration
 - Custom playerlist hover text
+- Custom bossbar to display your text
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
