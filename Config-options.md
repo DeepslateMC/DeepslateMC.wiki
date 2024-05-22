@@ -133,3 +133,14 @@ Controls the segmentation style of the bossbar. Valid options are: `PROGRESS`, `
 `text: '&6Custom Bossbar'`
 
 Sets the text displayed above the bossbar
+
+## actionbar
+### enabled
+`enabled: false`
+
+Turns the actionbar on or off
+
+### text
+`text: '&6Custom Actionbar'`
+
+Sets the text displayed above the inventory
