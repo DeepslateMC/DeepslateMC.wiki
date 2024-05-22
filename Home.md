@@ -17,6 +17,7 @@ This is a list of the current features:
 - Simple Tablist decoration
 - Custom playerlist hover text
 - Custom bossbar to display your text
+- Custom actionbar message
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
