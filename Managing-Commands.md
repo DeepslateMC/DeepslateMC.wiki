@@ -18,7 +18,7 @@ Example: If you want to remove the `/autosmelt` command you use:
 `- []`
 
 # Creating an alias
-If you want add another command to execute something you can add the following into your commands.yml file:
+If you want to add another command to execute something you can add the following into your commands.yml file:
 
 `aliases:`
 
