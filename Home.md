@@ -11,7 +11,6 @@ This is a list of the current features:
 - Configurable /help output
 - Spawn commands
 - Ability to disable knowledgebook clicks
-- Autosmelt pickaxes
 - Toggleable move error messages
 - Configurable debug menu brand
 - Simple Tablist decoration
