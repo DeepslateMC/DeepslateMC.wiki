@@ -144,3 +144,10 @@ Sets the text displayed above the inventory
 `miniMessageMotdSupport: false`
 
 Sets wether the MOTD from the `server.properties` file should be interpreted as MiniMessage string. With MiniMessage you can create things like gradients easier. Make sure to use the [Editor](https://webui.advntr.dev/) to create your MOTD
+
+## miniMessageMessages
+`miniMessageMessages: false`
+
+If this is `false`, all messages will be interpreted using legacy color codes with the `&` symbol.
+
+If this is `true`, all messages in the `messages.yml` will be interpreted using the MiniMessage format. With MiniMessage you can create things like gradients easier. Make sure to use the [Editor](https://webui.advntr.dev/) to create your messages.
