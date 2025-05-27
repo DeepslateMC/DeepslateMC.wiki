@@ -151,3 +151,8 @@ Sets wether the MOTD from the `server.properties` file should be interpreted as 
 If this is `false`, all messages will be interpreted using legacy color codes with the `&` symbol.
 
 If this is `true`, all messages in the `messages.yml` will be interpreted using the MiniMessage format. With MiniMessage you can create things like gradients easier. Make sure to use the [Editor](https://webui.advntr.dev/) to create your messages.
+
+## sendSpectatorModePackets
+`sendSpectatorModePackets: true`
+
+If this is `false`, packets containing the gamemode change to the spectator mode will not be send to other players. Because of this, the spectator player will not appear differently in the tablist. The player in spectator mode will still see himself modified in the tablist. If this is set to `true`, vanilla behaviour will be used.
