@@ -18,6 +18,7 @@ This is a list of the current features:
 - Custom bossbar to display your text
 - Custom actionbar message
 - MiniMessage support for the MOTD
+- Option to not show spectator mode players modified in the tablist
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
