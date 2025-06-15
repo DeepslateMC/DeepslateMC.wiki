@@ -156,3 +156,10 @@ If this is `true`, all messages in the `messages.yml` will be interpreted using 
 `sendSpectatorModePackets: true`
 
 If this is `false`, packets containing the gamemode change to the spectator mode will not be send to other players. Because of this, the spectator player will not appear differently in the tablist. The player in spectator mode will still see himself modified in the tablist. If this is set to `true`, vanilla behaviour will be used.
+
+## serverLinks
+`serverLinks:`
+
+`  <gold>Website: 'https://pascalpex.de'`
+
+You can add key value pairs of names and URLs here. Those links will be shown to players in their game pause menu. The name of the link supports Minimessage.
