@@ -19,6 +19,7 @@ This is a list of the current features:
 - Custom actionbar message
 - MiniMessage support for the MOTD
 - Option to not show spectator mode players modified in the tablist
+- Option to add server links to the game pause menu
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
