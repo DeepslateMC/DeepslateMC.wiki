@@ -32,6 +32,9 @@
 
 `/setspawn` - Sets the spawn
 
+## Unbreakable
+`/unbreakable` - Makes the item in your hand unbreakable
+
 # Permissions
 ## Command permissions
 `/deepslate` - `deepslate.command`
@@ -47,6 +50,8 @@
 `/spawn` - `deepslate.spawn`
 
 `/setspawn` - `deepslate.setspawn`
+
+`/unbreakable` - `deepslate.unbreakable`
 
 ## Other permissions
 `deepslate.maintenancebypass` Allows to join the server while being in maintenance mode
