@@ -163,3 +163,8 @@ If this is `false`, packets containing the gamemode change to the spectator mode
 `  <gold>Website: 'https://pascalpex.de'`
 
 You can add key value pairs of names and URLs here. Those links will be shown to players in their game pause menu. The name of the link supports Minimessage.
+
+## enableTablist
+`enableTablist: true`
+
+If set to false, this hides all players from the tablist, including yourself
