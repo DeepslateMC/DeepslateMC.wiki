@@ -143,7 +143,7 @@ Sets the text displayed above the inventory
 ## miniMessageMotdSupport
 `miniMessageMotdSupport: true`
 
-Sets wether the MOTD from the `server.properties` file should be interpreted as MiniMessage string. With MiniMessage you can create things like gradients easier. Make sure to use the [Editor](https://webui.advntr.dev/) to create your MOTD
+Sets wether the MOTD from the `server.properties` file should be interpreted as MiniMessage string. With MiniMessage you can create things like gradients easier. Make sure to use the [Editor](https://webui.advntr.dev/) to create your MOTD.
 The new default is `true` and the option to disable this will be removed in a future release
 
 ## miniMessageMessages
