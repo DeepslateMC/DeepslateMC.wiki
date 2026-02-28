@@ -21,6 +21,7 @@ This is a list of the current features:
 - Option to not show spectator mode players modified in the tablist
 - Option to add server links to the game pause menu
 - /unbreakable command to make an item unbreakable
+- Option to hide all players from the tablist (including yourself)
 
 ## Subpages
 Here you can read everything about the following things by clicking on them:
