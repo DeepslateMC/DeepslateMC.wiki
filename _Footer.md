@@ -1,1 +1,1 @@
-[Download here](https://pascalpex.de/deepslate/)
+[New wiki/docs](https://deepslatemc.de/docs)
