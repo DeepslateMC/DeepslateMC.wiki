@@ -1,1 +1,0 @@
-# The wiki/documentation was moved to https://deepslatemc.de/docs
